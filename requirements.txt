@@ -1,0 +1,4 @@
+alpaca-py
+streamlit
+pandas
+plotly
